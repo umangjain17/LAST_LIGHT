@@ -50,9 +50,12 @@ python -m http.server 8000
 Open http://localhost:8000. An internet connection is needed for Three.js.
 
 ## Screenshots
-![Village](docs/screenshots/village.png)
-![Snowball Shot](docs/screenshots/snowball.png)
-![Quiz](docs/screenshots/quiz.png)
+<img width="1917" height="900" alt="village" src="https://github.com/user-attachments/assets/dfdbbd1f-5305-4e40-8ec7-3c9eeb5f40ac" />
+
+<img width="897" height="720" alt="snowball" src="https://github.com/user-attachments/assets/9223d142-7879-46c7-876c-e24bf38835ac" />
+
+<img width="925" height="507" alt="quiz" src="https://github.com/user-attachments/assets/b4176288-b6fd-41d1-8bdb-d13c1a3885dc" />
+
 
 ## Credits and references
 - Code generated with Claude (Anthropic), directed and tested by Umang
