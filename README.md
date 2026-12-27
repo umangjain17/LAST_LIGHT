@@ -2,7 +2,7 @@
 
 A 3D browser game. A snowy village has lost its Christmas lights, and you bring them back.
 
-**Play:** https://umangjain17.github.io/last-light/
+**Play:** https://umangjain17.github.io/LAST_LIGHT/
 
 ## Objectives
 Help three villagers find their lost presents, light their districts and wake the great tree.
