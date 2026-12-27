@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Last Light: A Christmas Village</title>
+<link href="https://fonts.googleapis.com/css2?family=Rye&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="objective" class="panel"><p id="goal"></p><div id="bulbs"></div></div>
+<canvas id="minimap" class="panel" width="420" height="420"></canvas>
+<button id="pause" class="btn">Menu</button>
+<select id="travel" class="btn" aria-label="Travel to"><option value="">Travel to…</option><option value="0,12">Great Tree</option><option value="0,-48">Jingle Square</option><option value="0,-108">Santa Palace</option><option value="0,-100">New York</option><option value="42,-29">Ski Resort</option><option value="44,6">Reindeer Meadow</option><option value="-50,0">Whispering Pines</option></select>
+<div id="guide"><span id="arrow">▲</span> <span id="distance"></span></div>
+<div id="toast" class="panel" role="status"></div>
+<div id="dialogue" class="panel" hidden><h2 id="speaker"></h2><p id="line"></p><button id="next" class="btn">Continue (E)</button></div>
+<div id="menu"><div class="card">
+<div class="lights"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<h1>Last Light</h1><p>A Christmas Village</p>
+<p>The lights are out. Find three villagers and bring the glow back.</p>
+<p class="keys">Walk: WASD, arrows or joystick<br>Look: drag, or Q and R. Zoom: scroll<br>Talk: E or Talk button<br>Pause: Esc</p>
+<button id="play" class="btn">Explore Village</button> <button id="snow" class="btn">Snowball Shot</button> <button id="quiz" class="btn">Santa's Quiz</button> <button id="how" class="btn">How to Play</button> <button id="mute" class="btn">Sound: on</button></div></div>
+<div id="clocks" class="panel" hidden></div>
+<div id="keys" class="panel">WASD: walk · E: talk · Drag: look · Scroll: zoom · Q/R: turn · Esc: menu</div>
+<button id="helpbtn" class="btn">Help (H)</button>
+<div id="help" hidden><div class="card">
+<h2>How to Play</h2>
+<p>Goal: bring the lights back to the village.</p>
+<ol><li>Follow the gold arrow to a villager and get their quest.</li><li>Collect their 3 lost presents, then return.</li><li>Press E or the Talk button.</li>
+<li>The district lights up. Menu games are an optional second way.</li><li>Light all three to wake the great tree.</li></ol>
+<p>Walk: WASD, arrow keys or joystick<br>Look: drag the screen, or Q and R<br>Zoom: mouse scroll<br>Menu: Esc</p>
+<p>Snowball Shot: drag back and let go. 3 hits in 5 throws.<br>Quiz: 5 right out of 7, 15 seconds each.<br>Elevators: step on a gold pad in the palace.<br>Travel: use the Travel to list.</p>
+<button id="helpclose" class="btn">Got it</button></div></div>
+<div id="arcade" hidden></div>
+<div id="stick"><i></i></div>
+<button id="talk" class="panel">Talk (E)</button>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
